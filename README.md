@@ -1,6 +1,10 @@
 
 # Student Performance AI
 
+
+🚀 **Live Demo:** https://pn3nuiqyubo5cdd9xc4dms.streamlit.app/
+
+An AI-powered student performance prediction and analytics dashboard built using Python and Streamlit.
 An advanced machine learning application for student academic performance prediction and analytics.
 
 ## Features
